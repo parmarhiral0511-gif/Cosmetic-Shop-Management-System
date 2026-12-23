@@ -1,0 +1,345 @@
+﻿/* General Styles */
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background:#F08080;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('http://localhost:2114/Cosmetic2/Cosmetic2/beauty product.jpeg') no-repeat center center/cover;
+            height: 700px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            color:White;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .btn-order {
+            background:#F08080; /*#ff4500*/
+            padding: 12px 25px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn-order:hover {
+            background: #d63b00;
+        }
+
+                
+
+        /* About Section */
+        .about {
+            background: #ffeadb;
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            background: #F08080;
+            text-align: center;
+            padding: 20px;
+            color: white;
+}
+
+
+ 
+  /*product*/
+  
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+#content {
+    padding: 20px;
+}
+
+.product-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-left:290px;
+}
+
+.product {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 0;
+    text-align: center;
+    width: 330px;
+    margin: 0;
+
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+
+.navbarp 
+{
+    background:08080;
+    background-image:url('');
+    padding: 0;
+    text-align: center;
+}
+
+.navbarp a 
+{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbarp a:hover 
+{
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    
+}
+
+.aboutp 
+{
+    background: #ffeadb;
+    padding: 50px;
+    text-align: center;
+}
+
+.footerp 
+{
+    background: #ff7f50;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.style1 
+{
+    font-weight: normal;
+}
+ 
+ 
+
+/* Login */
+body 
+{ 
+    font-family: Arial, sans-serif; 
+    text-align: center; 
+    padding: 50px; 
+    background-color:Blue;
+}
+        
+ .login-container
+ { 
+     width: 349px; 
+     margin:auto; 
+     padding: 60px; 
+     border: 1px solid #ddd; 
+     border-radius: 10px; 
+        
+}
+        
+.input-box 
+{ 
+    width: 95%;
+     padding: 10px; 
+     margin-bottom: 10px; 
+     border: 1px solid #ccc; 
+     border-radius: 5px; 
+}
+        
+.btn 
+{ 
+    width: 100%; 
+    padding: 10px; 
+    background: blue;
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+
+/* About Us */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    background-image:url('http://localhost:60432/Cosmetic2/about.jpg');
+    height:600px;
+}
+
+.container {
+    width: 68%;
+    margin: 50px auto;
+    padding: 20px;  
+    background-color: inherit;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: justify;
+}
+
+h1 {
+    color: #d63384;
+}
+
+.about-text {
+    font-size: 20px;
+    color: #555;
+}
+        
+     
+/* Contact Us */
+
+body {
+            background-image: url(''); /* Replace with your background image path */
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #F08080;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: 100px auto; /* Added margin for better spacing */
+            padding: 20px;
+            background: rgba(255, 234, 219, 0.9); /* Semi-transparent background */
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Added shadow for depth */
+        }
+
+        .contact-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-header h2 {
+            font-size: 2.5em; /* Increased font size */
+            color: #F08080;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1em;
+    height: 74px;
+}
+
+        .contact-form button {
+            padding: 12px; /* Increased padding for a larger button */
+            background: #F08080;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.2em; /* Increased font size */
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s; /* Added transform transition */
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Added shadow for depth */
+        }
+
+        .contact-form button:hover {
+            background: #e67e22;
+            transform: translateY(-2px); /* Slight lift effect on hover */
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        .style1 {
+            font-weight: bold;
+        }
+
+        /* About Section
+        .about {
+            background: #ffeadb;
+            padding: 50px;
+            text-align: center;
+        } */
+
+        /* Footer */
+        .footer {
+            background: #F08080;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
