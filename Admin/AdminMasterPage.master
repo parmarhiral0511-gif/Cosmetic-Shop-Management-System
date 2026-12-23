@@ -1,0 +1,56 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="Cosmetic2_Admin_AdminMasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+        <link href="an.css" rel="stylesheet" type="text/css" />
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+<form id="form1" runat="server">
+     <div class="m">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+         <!-- Navigation Bar -->
+        <div class="navbar">
+        <a href="Home.aspx">Home</a>
+        <a href="Products.aspx">Products</a>
+        <a href="About.aspx">About us</a>       
+        <a href="Contact.aspx">Contact us</a>
+        <a href="Login.aspx">Login</a> 
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1 style="color: #FFFFFF">Welcome to Glam Heaven Cosmetic shop</h1>
+            <br/>
+            <a href="PRODUCTS.aspx" class="btn-order">More details</a>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about">
+        <h2>About Us</h2>
+        <p>Sweet Delights Bakery has been serving fresh, handmade baked goods for over a decade. We use only the finest ingredients to ensure the best taste and quality.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2024 Glam Heaven | Follow us on:
+             <a href="https://www.instagram.com/" style="color: white; text-decoration: underline;">Instagram</a> |
+            <a href="https://www.facebook.com/" style="color: white; text-decoration: underline;">Facebook</a>
+    </div>
+
+        </asp:ContentPlaceHolder>
+    </div>
+    
+   
+
+    
+    </form>
+</body>
+</html>
